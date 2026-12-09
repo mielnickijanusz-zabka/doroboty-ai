@@ -301,6 +301,14 @@ export function Shell() {
                 <Link className="inline-flex items-center gap-1" to="/auth/sign-in">
                   Strefa case <ArrowUpRight className="size-4" />
                 </Link>
+                <a
+                  className="inline-flex items-center gap-1"
+                  href="https://github.com/mielnickijanusz-zabka/doroboty-ai/issues"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Zgłoś problem <ArrowUpRight className="size-4" />
+                </a>
               </nav>
             </div>
             <div className="px-5 py-4 text-xs text-muted-foreground shadow-[var(--gui-divider-top-shadow)] lg:px-8">
