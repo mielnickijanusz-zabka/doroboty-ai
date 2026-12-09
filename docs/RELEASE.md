@@ -6,7 +6,7 @@ This prototype is a static, frontend-only demo with synthetic data. There is no 
 
 - Audience: course participants and people viewing the prototype demo.
 - Hosting: any static host serving `dist/` (planned: Vercel). Build command `npm run build`, output directory `dist`, Node.js 24 (see `.nvmrc`).
-- No environment variables are required. Do not add secrets to the frontend.
+- Optional analytics: set `VITE_POSTHOG_KEY` (PostHog project API key, public by design) and `VITE_POSTHOG_HOST` (for example `https://eu.i.posthog.com`) for Production. Without them the app runs without analytics. Do not add other secrets to the frontend.
 - Release only a commit whose `./scripts/verify` passed.
 
 ## Smoke checklist after publishing

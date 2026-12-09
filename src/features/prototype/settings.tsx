@@ -129,6 +129,11 @@ export function PrivacyPage() {
           scenariusz, w tym notatki.
         </p>
         <p>
+          Opublikowana wersja korzysta z PostHoga do statystyk: zapisuje odwiedzone strony i
+          kliknięcia w linki oraz przyciski. Nie zapisuje wpisywanych treści, zawartości formularzy
+          ani nagrań sesji.
+        </p>
+        <p>
           Możesz usunąć zmiany przyciskiem „Resetuj scenariusz” w ustawieniach lub wyczyścić dane
           witryny w przeglądarce. Hosting może prowadzić własne logi dostępu.
         </p>
